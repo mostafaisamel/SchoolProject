@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+*.mo
+*.swp
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# VS Code settings
+.settings/
+# Windows
+Thumbs.db
+desktop.ini
+# Mac
+.DS_Store
+# Exported data
+exports/
